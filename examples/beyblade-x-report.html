@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>real-or-seeded — beyblade-x</title>
+<style>:root{--accent:#2f9e68;--soft:#ebf8f0}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 12% -12%,var(--soft),transparent 62%),#f5f6f8;
+  color:#101319;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.5}
+.sheet{max-width:860px;margin:40px auto 64px;background:#fff;border:1px solid #e7e8ec;border-radius:26px;
+  overflow:hidden;box-shadow:0 1px 2px rgba(16,19,25,.05),0 30px 70px -30px rgba(16,19,25,.35)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:28px 34px 24px;
+  background:linear-gradient(140deg,#151920 0%,#1c222b 55%,#111419 100%)}
+.hero::before{content:"";position:absolute;top:-260px;right:-180px;width:560px;height:560px;
+  background:radial-gradient(circle,var(--accent),transparent 62%);opacity:.34}
+.hero>*{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:rgba(255,255,255,.55)}
+.brand b{font-size:13px;letter-spacing:.01em;text-transform:none;color:#fff}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.hero-main{display:flex;gap:32px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  margin-top:20px}
+.eyebrow{margin:0 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.5)}
+h1{margin:0;font-size:clamp(24px,4.2vw,37px);line-height:1.12;letter-spacing:-.022em;font-weight:800;
+  max-width:23ch;overflow-wrap:anywhere}
+.verdict{margin:16px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{background:var(--accent);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;
+  font-weight:700}
+.chip{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:12px;
+  color:rgba(255,255,255,.85)}
+.ring{position:relative;width:152px;height:152px;flex:0 0 auto}
+.ring svg{display:block;transform:rotate(-90deg)}
+.ring-track{stroke:rgba(255,255,255,.13)}
+.ring-fill{stroke:var(--accent)}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:3px}
+.ring-score{font-size:40px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.ring-denom{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.vitals{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:26px;border-radius:14px;
+  overflow:hidden;background:rgba(255,255,255,.09)}
+.vitals>div{background:rgba(255,255,255,.035);padding:12px 14px}
+.vitals dt{margin:0 0 4px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.5)}
+.vitals dd{margin:0;font-size:15px;font-weight:650;color:#fff}
+.body{padding:30px 34px 6px}
+h2{margin:0 0 4px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#5d6470}
+.sec-note{margin:0 0 14px;font-size:13px;color:#5d6470}
+.sigs{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid #e7e8ec}
+.sig{display:grid;grid-template-columns:minmax(0,1fr) 128px 54px;gap:16px;align-items:center;
+  padding:13px 0;border-bottom:1px solid #e7e8ec}
+.sig-text{min-width:0}
+.sig-label{display:block;font-size:14.5px;font-weight:650}
+.sig-note{display:block;margin-top:2px;font-size:12.5px;color:#5d6470;overflow-wrap:anywhere}
+.hint{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:#f2f3f6;
+  font-size:11px;color:#3c4250;font-variant-numeric:tabular-nums}
+.sig-meter{height:8px;border-radius:999px;background:#eceef2;overflow:hidden}
+.sig-meter i{display:block;height:100%;border-radius:999px}
+.sig-value{font-size:13.5px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+i.l0{background:linear-gradient(90deg,#4cc38a,#2f9e68)}
+i.l1{background:linear-gradient(90deg,#f7c948,#e08a00)}
+i.l2{background:linear-gradient(90deg,#ff7b72,#d13b40)}
+.lv0{color:#2f9e68}.lv1{color:#c47a00}.lv2{color:#d13b40}
+.ruler{position:relative;height:9px;border-radius:999px;margin:34px 0 8px;
+  background:linear-gradient(90deg,#e5484d 0 40%,#e08a00 40% 65%,#2f9e68 65% 100%)}
+.ruler mark{position:absolute;top:-8px;width:5px;height:25px;border-radius:3px;background:#fff;
+  border:2px solid #101319;transform:translateX(-50%)}
+.ruler-scale{display:flex;justify-content:space-between;font-size:10.5px;color:#8b8d98;
+  letter-spacing:.08em;margin-bottom:30px}
+.warn{margin:0 0 20px;padding:11px 14px;border:1px solid #efd9a4;border-radius:12px;background:#fff9ea;
+  font-size:13px;color:#6b4b00}
+.evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:12px;
+  list-style:none;margin:0 0 28px;padding:0}
+.ev{border:1px solid #e7e8ec;border-radius:14px;padding:14px;background:#fcfcfd}
+.ev-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tag{padding:2px 7px;border-radius:6px;background:#101319;color:#fff;font-size:10px;
+  letter-spacing:.1em;text-transform:uppercase;font-weight:650}
+.ev-meta{font-size:11.5px;color:#5d6470}
+.ev-reason{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:700;color:var(--accent)}
+.ev-text{margin:8px 0 10px;font-size:13.5px;color:#222733;overflow-wrap:anywhere}
+.ev-link{font-size:12px;font-weight:600;color:#1f5eff;text-decoration:none}
+.ev-link:hover{text-decoration:underline}
+.change{list-style:none;margin:0 0 28px;padding:0}
+.change li{position:relative;margin-bottom:7px;padding-left:20px;font-size:13.5px;color:#2c313c}
+.change li::before{content:"";position:absolute;left:4px;top:7px;width:7px;height:7px;
+  border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+footer{border-top:1px solid #e7e8ec;background:#fafafb;padding:16px 34px 22px;font-size:12px;
+  color:#5d6470}
+footer b{color:#101319}
+@media (max-width:620px){
+  .sheet{margin:16px 10px 40px;border-radius:20px}
+  .hero,.body{padding-left:22px;padding-right:22px}
+  .vitals{grid-template-columns:repeat(2,1fr)}
+  .sig{grid-template-columns:minmax(0,1fr) 54px;row-gap:10px}
+  .sig-meter{grid-column:1/-1;grid-row:2}
+  footer{padding-left:22px;padding-right:22px}
+}
+@media print{
+  body{background:#fff}
+  .sheet{margin:0;border:0;border-radius:0;box-shadow:none}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head>
+<body><main class="sheet">
+<header class="hero"><div class="brand"><span class="dot"></span><b>real-or-seeded</b><span>sample report</span></div>
+<div class="hero-main"><div>
+<p class="eyebrow">Is this hype real, or was it seeded?</p>
+<h1>beyblade-x</h1>
+<div class="verdict"><span class="pill">Mostly organic</span>
+<span class="chip">confidence: high</span>
+<span class="chip">55 posts</span></div></div>
+<div class="ring"><svg viewBox="0 0 160 160" width="152" height="152" role="img" aria-label="Organic score 93 of 100">
+<circle class="ring-track" cx="80" cy="80" r="66" fill="none" stroke-width="13"/>
+<circle class="ring-fill" cx="80" cy="80" r="66" fill="none" stroke-width="13" stroke-linecap="round"
+ stroke-dasharray="385.7 414.7"/></svg>
+<div class="ring-center"><span class="ring-score">93</span><span class="ring-denom">/ 100 organic</span></div></div></div>
+<dl class="vitals">
+<div><dt>Sample</dt><dd>55 posts</dd></div>
+<div><dt>Platforms</dt><dd>lihkg, ptt, threads</dd></div>
+<div><dt>Confidence</dt><dd>high</dd></div>
+<div><dt>Seeded points</dt><dd>1 / 14</dd></div>
+</dl></header>
+<section class="body">
+
+<h2>Signal breakdown</h2><p class="sec-note">0 = organic-looking · 2 = seeded-looking. Points sum to 1 of 14.</p>
+<ul class="sigs"><li class="sig"><div class="sig-text"><span class="sig-label">Near-duplicate phrasing</span><span class="sig-note">Repeated wording across different authors (EN + ZH)</span><span class="hint">0% of author pairs</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Burst posting</span><span class="sig-note">Share of posts inside the densest 7-day window</span><span class="hint">46% of posts</span></div><div class="sig-meter" aria-label="1 of 2, ambiguous"><i class="l1" style="width:50%"></i></div><span class="sig-value lv1">1/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Disclosure absence</span><span class="sig-note">Promo posts carrying no #ad / sponsored / 合作 label</span><span class="hint">0% of promo posts</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Creator concentration</span><span class="sig-note">Share of posts from the top 3 authors</span><span class="hint">13% of posts</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Engagement anomalies</span><span class="sig-note">Extreme like:comment ratios vs. the sample median</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Negative-signal absence</span><span class="sig-note">Visible criticism relative to visible praise</span><span class="hint">66% of likes</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li><li class="sig"><div class="sig-text"><span class="sig-label">Cross-platform copy</span><span class="sig-note">Same text appearing on more than one platform</span></div><div class="sig-meter" aria-label="0 of 2, organic-looking"><i class="l0" style="width:3%"></i></div><span class="sig-value lv0">0/2</span></li></ul>
+<div class="ruler" aria-hidden="true"><mark style="left:93%"></mark></div>
+<div class="ruler-scale"><span>0</span><span>40 seeded</span><span>65 organic</span><span>100</span></div>
+<h2>Evidence sample</h2><p class="sec-note">Representative posts from the sample.</p><ul class="evidence"><li class="ev"><div class="ev-top"><span class="tag">threads</span><span class="ev-meta">sung_shiou · 2026-06-19 · 44 likes · 0 comments</span></div><span class="ev-reason">Specific criticism</span><p class="ev-text">有兩件事情 1.過年時候有人要打爆親戚小孩發文求助，讓大家知道陀螺的存在 2.有人因為陀螺差0.06克而告人，讓大家知道重的陀螺很值錢 原本玩的人就變多了，加上黃牛開掃陀螺價格飆升 陀螺發大財</p><a class="ev-link" href="https://www.threads.com/@sung_shiou/post/DZw42z7kUVg/" rel="noopener noreferrer">View source →</a></li><li class="ev"><div class="ev-top"><span class="tag">threads</span><span class="ev-meta">dlhashi_0105 · 2026-06-29 · 20 likes · 1 comments</span></div><span class="ev-reason">Specific criticism</span><p class="ev-text">香港爆旋陀螺2026排隊大賽 將於6月30號晚10:30開始 到時現場相信會好多勇者 希望各位量力而為 能夠買到心頭好 // 【 爆旋陀螺X G1爭霸戰 灣仔合和商場期間限定店】 現場排隊及派籌安排 籌號只會於當天早上發放，7月1日將會發放250個籌號，7月2及3日將發放200籌號 限購數量： 每人每款貨品只限購買一件。</p><a class="ev-link" href="https://www.threads.com/@dlhashi_0105/post/DaLILXOk5Fl/" rel="noopener noreferrer">View source →</a></li><li class="ev"><div class="ev-top"><span class="tag">threads</span><span class="ev-meta">lau_ki_ki · 2026-04-22 · 17 likes · 2 comments</span></div><span class="ev-reason">High-visibility post</span><p class="ev-text">有冇人今個禮拜五/六（25/4-26/4）夜晚七點 去旺角登打士街休憩處玩陀螺 玩嘅世代係擊爆戰魂 小弟有一個DB盤 你哋帶陀螺同發射器就得 有意請DM/CM</p><a class="ev-link" href="https://www.threads.com/@lau_ki_ki/post/DXbfZaUiS_0/" rel="noopener noreferrer">View source →</a></li></ul>
+<h2>What would change this read</h2><ul class="change"><li>A sudden burst of near-identical phrasing</li><li>Promo posts outnumbering critical ones</li><li>Criticism thinning out while praise stays identically worded</li></ul>
+</section>
+<footer><b>Signals consistent with coordinated promotion — not proof that any account is fake.</b>
+Disclosure that cannot be checked is unknown, not absent. The score describes this collected sample
+(55 posts), not the whole conversation about the topic.</footer>
+</main></body></html>

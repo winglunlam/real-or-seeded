@@ -1,0 +1,500 @@
+{
+  "_note": "Real-world case-study corpus for 爆旋陀螺 / Beyblade X. Collected 2026-12-12. Sources: LIHKG thread 4143440 (HK, Cantonese), PTT BaseballXXXX + Stock boards (TW), Threads posts (HK/TW). NOT a random sample: whole threads were pulled, so posts cluster by thread date. LIHKG exposes only relative ages ('4 個月前'); those dates are approximated to the nearest month and are the weakest field in this file. LIHKG shows a net +/- vote score (recorded as likes, comments=0); PTT shows 推/噓 counts (recorded as likes, comments=0). Like counts are therefore NOT comparable across platforms. Kept verbatim, including profanity and slurs that appear in the original posts.",
+  "posts": [
+    {
+      "platform": "lihkg",
+      "author": "samsam026",
+      "date": "2026-08-10",
+      "text": "講真，最近呢大半年，爆旋陀螺（Beyblade X）喺香港忽然爆紅到奇奇怪怪。老老實實，其實陀螺呢樣嘢喺日本、韓國、大陸甚至東南亞，一直都有一定捧場客，從來都未完全死過。但唔知點解，香港前嗰兩三個月開始突然間爆起，無論係幾歲小朋友、二十幾歲連登仔、甚至三十幾歲大叔都搶埋一份。最離譜係個市場炒風：原價本來 $60 - $80 蚊一隻嘅普盒，只要係熱門齒輪或者高位配件，或者係盲盒（Random Booster）嘅隱藏款，喺玩具店同二手網居然可以炒到 $150 至 $200+，幾倍咁升！",
+      "likes": 8,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "samsam026",
+      "date": "2026-08-10",
+      "text": "個人覺得今代 X 確實係幾好玩，金屬碰撞感好正，但炒到 $200 蚊隻真係極度畸形。明明係老少咸宜嘅玩具，依家小朋友落去買隻陀螺都要睇炒狗面色，代理再唔大量補貨，呢個圈子遲早被炒狗玩死。",
+      "likes": 2,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "長崎そよ",
+      "date": "2026-08-10",
+      "text": "炒狗就係對個行業冇貢獻, 貨經佢手, 變咗真假都難分, 陀螺就唔知佢有冇用咗個code, 搞過啲抽包, 甚至係騙案. 食炒就即係支持炒狗打你尖, 偷/搶咗你件貨再賣返比你. 陀螺7月大貨未返果陣, 接近得食炒同炒狗自己玩, 仲要成條產業鏈, 炒狗掃哂啲貨, 搞比賽, 先收參加費, 再用佢掃既陀螺打爆你, 獎品都唔駛派, 最後含淚同佢食炒價買.",
+      "likes": 3,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "=0=",
+      "date": "2026-08-10",
+      "text": "爆咗啦，加上熱潮減退好多 炒家都玩到尾水lam lam脷 我自己跟人有窿路炒 賺咗幾年人工",
+      "likes": 2,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "大pat美雅",
+      "date": "2026-08-10",
+      "text": "仲有人玩咩？去晒玩水啦",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "哥布林",
+      "date": "2026-08-10",
+      "text": "我估熱潮過埋暑假就差唔多完，暑假後，小朋友老豆老母唔會咁爽手買玩具，而且貨又多番d，d人無咁餓不擇食，真係好想要先買 而且陀螺生產好快，慢慢市場會飽和",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "A文",
+      "date": "2026-08-10",
+      "text": "仲有啲炒狗買嚟放咗入去夾公仔機 dklm 根本夾唔到 正仆街 我發現最多 陀螺嘅地方就係啲夾公仔機場",
+      "likes": 2,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "江油照相館",
+      "date": "2026-08-10",
+      "text": "我覺得開學會興多兩個月，因為新學期大家想用陀螺識新朋友仔",
+      "likes": 1,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "廣島三井",
+      "date": "2026-08-10",
+      "text": "未必 而加啲家長好支持啲仔女玩陀螺 因為有呢樣嘢出返嚟 啲小朋友少對咗電話 同遊戲 同埋多咗同人溝通 父母又可以月佢Jump in 同仔女講同一個topic",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "今晚飲王老拮",
+      "date": "2026-08-10",
+      "text": "成班跟風， 搞到出面又炒又偷又搶 得啖笑",
+      "likes": 2,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "西村較貴",
+      "date": "2026-08-10",
+      "text": "自己早個月入坑玩，買下買下，到出街對戰。入場門覧又真係唔高，一百幾十就有隻好好用嘅同人shoot下，排隊玩時似玩以前搓王帝咁，加上陀螺係自古以來嘅遊戲，好過玩手遊。至於幾時完，就要睇下動畫幾時完，因為只要有新野、新玩法 都會keep得到個熱潮。",
+      "likes": 1,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "32857",
+      "date": "2026-08-10",
+      "text": "最近愈來愈多貨，炒風好快會完 但玩陀螺嘅熱潮唔會咁快完",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "冇圖冇真相",
+      "date": "2026-08-10",
+      "text": "其實呢代都出左3年 而家先越黎越多人入坑 玩既人個基數大左 入左坑繼續玩既人又多左 可能要一年半載 啲人開始玩到悶先會退",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "你捉虫",
+      "date": "2026-08-10",
+      "text": "理性討論，宜家beyblade X 呢個遊戲真係平衡得幾好 有錢既攻頂的確係可以提升贏面，但不至於屌打晒普通人，有技術成份，運氣又佔一d 門咩門檻，變咗任何人玩都可以有滿足感 搵到個盤就隨時開波，夠速食 只要廠果邊唔好突然整d破壞平衡既新款出黎，保持住宜家咁既meta, 出年暑假可以再爆過今年",
+      "likes": 5,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "黑色彼岸",
+      "date": "2026-08-10",
+      "text": "唔一定 pay to win呢點 先可以長玩長有",
+      "likes": 2,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "屌完中出即飛",
+      "date": "2026-09-10",
+      "text": "陀螺完先 定 PCG 卡完先？",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "爆裂火喉",
+      "date": "2026-09-10",
+      "text": "真 雖然女武神好勁 但係舊既鯊魚同神杖都唔差 仲要練速 練落點 加埋咁多比賽 其實好好玩",
+      "likes": 1,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "lihkg",
+      "author": "samsam026",
+      "date": "2026-09-10",
+      "text": "最近觀察到陀螺熱潮就算過咗暑假都完全冇減退，雖然間中出現供不應求、大貨細貨同炒價問題，但個人覺得呢個 IP 仲會延續一段長時間，主要有以下幾點：1. 入手門檻極低（CP值遠勝卡牌）2. 全年齡層覆蓋（4歲到70歲都玩得）3. 破除「手機病」嘅實體社交 4. 炒價會回落，生態會更健康",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://lihkg.com/thread/4143440/page/1"
+    },
+    {
+      "platform": "ptt",
+      "author": "evilevo",
+      "date": "2026-08-04",
+      "text": "[情報] 多美7867財報 戰鬥陀螺。多美玩具(7867) 業績 Tomy Co Ltd 第一季度集團營業利潤爲 55.1億 日元（+19.9%），而去年同期利潤爲 46 億 日元。戰鬥陀螺一顆炒到2000-300 黃金神杖甚至2萬 比日本妹還貴 另類HBM",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "lovecut",
+      "date": "2026-08-04",
+      "text": "會買陀螺的是黃金智障吧",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "stanley86300",
+      "date": "2026-08-04",
+      "text": "下一個泡泡瑪特 哈哈哈",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "sussj",
+      "date": "2026-08-04",
+      "text": "現在風頭上，過一陣子就退燒了",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "lyinchung",
+      "date": "2026-08-04",
+      "text": "黃牛概念股",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "CMOMP",
+      "date": "2026-08-04",
+      "text": "出貨都是原價,頂多是出貨量增加,倒賣賺到額外利潤",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "randystock",
+      "date": "2026-08-04",
+      "text": "這個很難退潮流，競技遊戲大人小孩都喜歡玩",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "jie5317",
+      "date": "2026-08-05",
+      "text": "小時候就沒興趣了 動畫有看而已，實際玩根本無聊",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "calqlus",
+      "date": "2026-08-05",
+      "text": "寶可夢卡比較好騙錢",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "EDhsiao",
+      "date": "2026-08-05",
+      "text": "要像ㄤ阿標一樣，贏家把輸家的陀螺贏走才刺激",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/Stock/M.1785846625.A.29B.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "cow1487",
+      "date": "2026-04-14",
+      "text": "[閒聊] 為什麼戰鬥陀螺突然文藝復興了？看到脆跟一些yt 突然在瘋戰鬥陀螺 甚至有些賣限量的店排爆 想想小時候是蠻紅的沒錯但好像沒有遊戲王紅 是我錯過了什麼事件嗎",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "hinesika",
+      "date": "2026-04-14",
+      "text": "網紅起頭跟風懷舊",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "nigatsuki",
+      "date": "2026-04-14",
+      "text": "另類教訓死小孩活動",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "lion01123",
+      "date": "2026-04-14",
+      "text": "其實戰鬥陀螺一直都有人氣 蠻常辦比賽",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "nigatsuki",
+      "date": "2026-04-14",
+      "text": "以前玩具店都山積，現在去玩具店反而變難找商品",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "zkow5566",
+      "date": "2026-04-14",
+      "text": "一直有人玩 跟突然跟風爆紅是兩回事",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "jonsir",
+      "date": "2026-04-14",
+      "text": "因為當初的屁孩們長大了 轉職台幣戰士電現在的屁孩",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "AhCheng",
+      "date": "2026-04-14",
+      "text": "打爆小朋友讓他們哭 其實也是脆才又更多人玩 比賽一直都有就是",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "joe51408",
+      "date": "2026-04-14",
+      "text": "脆過年的時候有人上來求救要能打哭小孩的組合 然後下面就開始推薦 之後原Po又上來更新後續 一路擴散",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "fman",
+      "date": "2026-04-14",
+      "text": "其實一直都不少人玩，但最近進入大家視野的是因為年初那篇打爆小孩脆文，大家才知道原來還有那麼多人玩，包括博恩第一篇回文就是在教怎麼打爆小孩，另外0.06g事件也讓大家知道原來戰鬥陀螺水那麼深，還能賣高價，就也讓一些跟風仔加入了",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "macrose",
+      "date": "2026-04-14",
+      "text": "因為X世代的那個軌道確實有坐出一些變化 外加戰鬥陀螺得競技是真的有技術成分的",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "GyroZeppeli",
+      "date": "2026-04-14",
+      "text": "動畫一直有在出 現在這麼瘋 講白一堆黃牛屯貨",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "merchape",
+      "date": "2026-04-14",
+      "text": "都黃牛 太可惡了",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "walkure",
+      "date": "2026-04-14",
+      "text": "去年底有個黑衣人拿手提箱在車站奔跑被警察臨檢發現是戰鬥陀螺算是個爆點，後來陸續有網紅在玩，打哭小孩等等，差不多是過年後開始供不應求，我家族玩具零售業",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "RedBottleona",
+      "date": "2026-04-14",
+      "text": "現在還很多太太/女朋友，當溜小孩一樣幫自己另一半約陀螺友",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "vince4687",
+      "date": "2026-04-14",
+      "text": "應該是原本就有一批人在玩 因為過年脆那篇讓大家知道 有一批人在玩",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776150208.A.7A1.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "cc001225",
+      "date": "2026-04-20",
+      "text": "[閒聊] 日本戰鬥陀螺限購？看到飄出來的文章 剛看朋友分享應該是台灣人的粉專 這…買這麼多是正常的嗎？！ 有打陀螺的大神能分享一下嗎？",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "d2x77",
+      "date": "2026-04-20",
+      "text": "買賣的風氣就是被這種人弄爛的 一個人爽搞到想正常買的人 會買到這種量想幹嘛應該都知道吧 不義之財？",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "arkroyal",
+      "date": "2026-04-20",
+      "text": "代購+同款篩貨 要篩出重量最重的",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "zx850408",
+      "date": "2026-04-20",
+      "text": "就台灣現在太多牛搞出來的下場 港版跟日版一些比較熱門的幾乎也都被台灣人掃光了",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "nigatsuki",
+      "date": "2026-04-20",
+      "text": "炒這個真的很神經 戰鬥陀螺本身好玩啊，但把市場搞成這樣很爛",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "a60525025",
+      "date": "2026-04-20",
+      "text": "FUNBOX的店員都快被搞瘋 星期日沒貨運 所以沒上架補貨 也被一堆瘋子罵",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "ptt",
+      "author": "jackwelch",
+      "date": "2026-04-20",
+      "text": "過三年都是一堆塑膠垃圾",
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.ptt.cc/bbs/BaseballXXXX/M.1776688441.A.9B6.html"
+    },
+    {
+      "platform": "threads",
+      "author": "gdsmilehktoy",
+      "date": "2026-05-01",
+      "text": "不時見到有人問點解陀螺又hit返、成班弱智學細路玩陀螺之類。本人愚見歸納以下脈絡：喺今年農曆新年期間，有個台灣網民，懇求廣大網民推薦、不惜工本地可以打喊親戚細路嘅陀螺。一眾網友熱烈推薦，樓主最後同親戚細路各有輸贏。之後有台灣網紅拍片，演示用大人的力量實現嘅陀螺實力，同小朋友對戰打到對方喊，條片都紅咗。個熱潮亦都慢慢傳咗嚟香港。咁本身都有人玩嘅，不過喺社交網絡流量效應之下，就吸引愈嚟愈多人圈外人參與想食流量，令陀螺熱潮傳得更廣。",
+      "likes": 9,
+      "comments": 4,
+      "url": "https://www.threads.com/@gdsmilehktoy/post/DX0TenpgeNa/"
+    },
+    {
+      "platform": "threads",
+      "author": "sung_shiou",
+      "date": "2026-06-19",
+      "text": "有兩件事情 1.過年時候有人要打爆親戚小孩發文求助，讓大家知道陀螺的存在 2.有人因為陀螺差0.06克而告人，讓大家知道重的陀螺很值錢 原本玩的人就變多了，加上黃牛開掃陀螺價格飆升 陀螺發大財",
+      "likes": 44,
+      "comments": 0,
+      "url": "https://www.threads.com/@sung_shiou/post/DZw42z7kUVg/"
+    },
+    {
+      "platform": "threads",
+      "author": "dlhashi_0105",
+      "date": "2026-06-29",
+      "text": "香港爆旋陀螺2026排隊大賽 將於6月30號晚10:30開始 到時現場相信會好多勇者 希望各位量力而為 能夠買到心頭好 // 【 爆旋陀螺X G1爭霸戰 灣仔合和商場期間限定店】 現場排隊及派籌安排 籌號只會於當天早上發放，7月1日將會發放250個籌號，7月2及3日將發放200籌號 限購數量： 每人每款貨品只限購買一件。",
+      "likes": 20,
+      "comments": 1,
+      "url": "https://www.threads.com/@dlhashi_0105/post/DaLILXOk5Fl/"
+    },
+    {
+      "platform": "threads",
+      "author": "lau_ki_ki",
+      "date": "2026-04-22",
+      "text": "有冇人今個禮拜五/六（25/4-26/4）夜晚七點 去旺角登打士街休憩處玩陀螺 玩嘅世代係擊爆戰魂 小弟有一個DB盤 你哋帶陀螺同發射器就得 有意請DM/CM",
+      "likes": 17,
+      "comments": 2,
+      "url": "https://www.threads.com/@lau_ki_ki/post/DXbfZaUiS_0/"
+    }
+  ]
+}

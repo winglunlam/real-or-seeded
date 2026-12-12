@@ -1,0 +1,113 @@
+{
+  "note": "Synthetic sample data for testing the scorer. Not real posts.",
+  "posts": [
+    {
+      "author": "a1",
+      "comments": 40,
+      "date": "2026-12-01",
+      "likes": 60000,
+      "platform": "xiaohongshu",
+      "text": "glass skin in a bottle must have link in bio 闭眼入",
+      "url": ""
+    },
+    {
+      "author": "a2",
+      "comments": 30,
+      "date": "2026-12-01",
+      "likes": 45000,
+      "platform": "tiktok",
+      "text": "glass skin in a bottle must have comment link",
+      "url": ""
+    },
+    {
+      "author": "a3",
+      "comments": 25,
+      "date": "2026-12-02",
+      "likes": 38000,
+      "platform": "instagram",
+      "text": "glass skin in a bottle must have shop now",
+      "url": ""
+    },
+    {
+      "author": "u1",
+      "comments": 85,
+      "date": "2026-11-10",
+      "likes": 320,
+      "platform": "reddit",
+      "text": "gave me a breakout and irritation, disappointed",
+      "url": ""
+    },
+    {
+      "author": "u2",
+      "comments": 60,
+      "date": "2026-10-22",
+      "likes": 210,
+      "platform": "reddit",
+      "text": "sticky texture, doesn't work for dry skin",
+      "url": ""
+    },
+    {
+      "author": "a4",
+      "comments": 35,
+      "date": "2026-12-01",
+      "likes": 52000,
+      "platform": "youtube",
+      "text": "glass skin in a bottle must have discount code",
+      "url": ""
+    },
+    {
+      "author": "a5",
+      "comments": 28,
+      "date": "2026-12-02",
+      "likes": 41000,
+      "platform": "xiaohongshu",
+      "text": "glass skin in a bottle must have link in bio 必買",
+      "url": ""
+    },
+    {
+      "author": "a6",
+      "comments": 22,
+      "date": "2026-12-03",
+      "likes": 39000,
+      "platform": "tiktok",
+      "text": "glass skin in a bottle must have comment link 種草",
+      "url": ""
+    },
+    {
+      "author": "a7",
+      "comments": 20,
+      "date": "2026-12-03",
+      "likes": 36000,
+      "platform": "instagram",
+      "text": "glass skin in a bottle must have shop now 閉眼入",
+      "url": ""
+    },
+    {
+      "author": "a8",
+      "comments": 18,
+      "date": "2026-12-04",
+      "likes": 33000,
+      "platform": "youtube",
+      "text": "glass skin in a bottle must have discount code",
+      "url": ""
+    },
+    {
+      "author": "u3",
+      "comments": 44,
+      "date": "2026-11-18",
+      "likes": 180,
+      "platform": "reddit",
+      "text": "overhyped, waste of money, sticky finish",
+      "url": ""
+    },
+    {
+      "author": "u4",
+      "comments": 38,
+      "date": "2026-10-30",
+      "likes": 150,
+      "platform": "reddit",
+      "text": "does not work, disappointed after two weeks",
+      "url": ""
+    }
+  ]
+}

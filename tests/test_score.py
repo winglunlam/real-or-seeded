@@ -71,6 +71,14 @@ class TestScore(unittest.TestCase):
         self.assertGreaterEqual(r["organic_score"], 65)
         self.assertEqual(r["signals"]["negative_signal_absence"], 0)
 
+    def test_ninja_creami_case_study_scores_mostly_organic(self):
+        # Published number in examples/ninja-creami-case-study.md: 79, low confidence.
+        posts = json.loads((ROOT / "examples/ninja-creami-reddit-posts.json").read_text())["posts"]
+        r = score(posts)
+        self.assertEqual(r["sample_size"], 36)
+        self.assertEqual(r["organic_score"], 79)
+        self.assertEqual(r["confidence"], "low")
+
     def test_negative_visibility_falls_back_when_no_engagement_reported(self):
         # Regression: HN comments come back with 0 points, so a likes-weighted ratio
         # collapsed to 0.0 and criticism was scored as absent on a 22% critical sample.

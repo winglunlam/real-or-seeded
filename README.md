@@ -90,7 +90,7 @@ Every published case above is a regression test, and running them found six real
 - **Relevance filtering used OR, not AND**, so `--hn "West Country cider"` returned 93% geopolitics threads. Two-character terms were dropped, reducing `"Devin AI"` to `"Devin"`. Latin matching also had no word boundaries, so `"Creami"` matched inside `"screaming"` and filled an ice-cream sample with unrelated threads.
 - **`sample-report.html` could not warn** about thin or engagement-free samples; warnings are now part of the score result and render into the report.
 
-20 offline tests cover all of these.
+21 offline tests cover these fixes and pin both published case studies.
 
 ## Data sources (tiered, no key first)
 
@@ -129,22 +129,23 @@ Reports say *"signals consistent with coordinated promotion"* — never *"this a
 ## Development
 
 ```bash
-python3 -m unittest discover tests   # 7 tests, fully offline, no key
+python3 -m unittest discover tests   # 21 tests, fully offline, no key
 ```
 
-Tests cover the scorer (including an organic-control calibration), the HTML report (markup escaping, thin-sample warning), and the HN/GitHub collector parsers against fixture payloads. Live collectors are never run in CI. GitHub Actions runs the suite on push (`.github/workflows/test.yml`).
+Tests cover the scorer (calibration, negative-absence semantics, lexicon overrides, confidence and platform coverage), relevance filtering, the HTML report (markup escaping, thin-sample warnings), the HN/GitHub collector parsers against fixture payloads, and both published case studies as regression fixtures. Live collectors are never run in CI. GitHub Actions runs the suite on push (`.github/workflows/test.yml`).
 
 ## Repo structure
 
 ```
 skills/real-or-seeded/
   SKILL.md                  # agent instructions + workflow + rules
+  lexicons.json             # EN/ZH promo, disclosure and negative terms
   scripts/collect.py        # tiered collectors: HN, GitHub, import, --diagnose
   scripts/score.py          # deterministic 7-signal scorer + HTML report
   references/methodology.md # scoring formula, signals, known limits
 docs/data-access.md         # data tiers + per-platform reality check
-examples/                   # synthetic demo, sample report, validation samples
-tests/                      # offline unit tests
+examples/                   # two case studies + reports, synthetic demo, validation samples
+tests/                      # 21 offline unit tests
 ```
 
 ## Status & roadmap
